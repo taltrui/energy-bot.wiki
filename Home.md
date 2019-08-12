@@ -1,9 +1,4 @@
 # Welcome to the PR Notificator wiki!
 
-# Index
-
-* Español
-1. Configurando el bot.
-
-* English
-1. Bot configuration.
+# [Wiki en español](https://github.com/taltrui/pr-notificator/wiki/Español)
+# [English wiki](https://github.com/taltrui/pr-notificator/wiki/English)
