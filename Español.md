@@ -127,3 +127,27 @@ Ponemos el `State` a `Active` y luego presionamos `Save`
 
 **Listo! nuestro scheduler está configurado**
 
+## 5. Configuraciones finales.
+
+Ya con el scheduler configurado, deberemos configurar las variables de entorno para que nuestro bot pueda funcionar.
+
+En la página principal de la app, iremos a `Settings` y presionaremos en `Reveal Config Vars`
+
+![image](https://user-images.githubusercontent.com/39491996/62947744-70c3f280-bdb9-11e9-9720-61c3121b74b0.png)
+
+Y se deberán agregar las siguientes variables:
+
+```
+GITHUB_API_URI = https://api.github.com/graphql
+GITHUB_AUTH_TOKEN = TOKEN DE GITHUB
+SLACK_BOT_TOKEN = TOKEN DEL BOT DE SLACK
+YARN_PRODUCTION = false
+NPM_CONFIG_PRODUCTION = false
+```
+**IMPORTANTE: Las últimas dos keys `NPM_CONFIG_PRODUCTION` y `YARN_PRODUCTION` son necesarias para evitar el comportamiento default de Heroku y eliminar las devDependencies al buildear el proyecto. Ya que esto elimina también el [CLI de Babel](https://babeljs.io/docs/en/babel-cli) y no nos permite ejecutar la transpilación de nuestro bot**
+
+Las variables deberían quedar así:
+
+![image](https://user-images.githubusercontent.com/39491996/62948046-10818080-bdba-11e9-9658-fbf68f13c6cb.png)
+
+_**Una vez finalizado esto nuestro, felicitaciones, el bot se encuentra totalmente funcional y listo para ser ejecutado con la rutina que configuraste!**_
