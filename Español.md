@@ -1,4 +1,4 @@
-# Bienvenida/o a la wiki del bot!
+# Bienvenida/o a guía de uso y deploy del bot!
 
 ## 1. Configurando el bot.
 
